@@ -144,3 +144,11 @@ bun.lock
 graphify-out/
 # Extracted screenshot plugin assets
 zcall-native/native-engine/zcall-audio
+
+# Arch Linux makepkg artifacts
+/pkg/
+/src/
+/zalo-for-linux/
+/zadark/
+*.pkg.tar.*
+*.nupkg
